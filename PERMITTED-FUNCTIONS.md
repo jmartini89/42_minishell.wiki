@@ -13,7 +13,7 @@ malloc
 free
 write
 ```
-### fd
+### file descriptor
 ```
 open
 read
