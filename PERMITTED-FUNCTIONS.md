@@ -1,19 +1,26 @@
+### readline
 ```
 readline
 rl_on_new_line
 rl_replace_line
 rl_redisplay
 add_history
-
+```
+### usual stuff
+```
 printf
 malloc
 free
 write
-
+```
+### fd
+```
 open
 read
 close
-
+```
+### process
+```
 fork
 wait
 waitpid
@@ -22,13 +29,18 @@ wait4
 signal
 kill
 exit
-
+```
+### dir
+```
 getcwd
 chdir
 stat
 lstat
 fstat
 unlink
+```
+### execution
+```
 execve
 dup
 dup2
@@ -38,7 +50,9 @@ readdir
 closedir
 strerror
 errno
-
+```
+### terminal
+```
 isatty
 ttyname
 ttyslot
