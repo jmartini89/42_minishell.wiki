@@ -1,1 +1,2 @@
-![](https://c.tenor.com/c2B5YyIU8CcAAAAM/happy-back-to-school.gif)
+# MINISHELL WIKI
+![](https://thumbs.gfycat.com/CalmLongBongo-size_restricted.gif)
