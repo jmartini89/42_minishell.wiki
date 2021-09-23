@@ -1,7 +1,7 @@
 # DEFINITIONS
 ### TOKEN
 ```
-WORDtest
+WORD
     sequence of characters treated as a unit
     may not include unquoted metacharacters
 OPERATOR
