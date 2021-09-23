@@ -1,29 +1,38 @@
 # DEFINITIONS
 ### TOKEN
-    WORD
-        sequence of characters treated as a unit
-        may not include unquoted metacharacters
-    OPERATOR
-	    unquoted metacharacter
+```
+WORD
+    sequence of characters treated as a unit
+    may not include unquoted metacharacters
+OPERATOR
+    unquoted metacharacter
+```
 
 ### METACHARACTERS
-	    space, tab, newline
-	    | & ; ( ) < >
+```
+space, tab, newline
+| & ; ( ) < >
+```
 
 ### ESCAPE CHARACTER
-	    non-quoted backslash \
-	    preserves literal value of next character that follows
+```
+non-quoted backslash \
+preserves literal value of next character that follows
+```
 
 ### BUILTIN
-	    command implemented in shell
+```
+command implemented in shell
+```
 
 ### QUOTES
-            SINGLE
-		        preserves the literal value of each character within the quotes
-            DOUBLE
-		        preserves the literal value of all characters within the quotes
-		        exception: $ ‘ \ !
-
+```
+SINGLE
+    preserves the literal value of each character within the quotes
+DOUBLE
+    preserves the literal value of all characters within the quotes
+    exception: $ ‘ \ !
+```
 
 # OPERATIONS
 
