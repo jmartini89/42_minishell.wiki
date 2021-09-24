@@ -51,7 +51,7 @@
 the Unicode (ISO/IEC 10646) character whose value is the hexadecimal value HHHHHHHH (one to eight hex digits)
 ```
 ## env
-### TODO : not a BASH builtin
+**TODO : not a BASH builtin**
 ## exit
 `exit [n]`
 * Exit the shell, returning a status of n to the shell’s parent.
