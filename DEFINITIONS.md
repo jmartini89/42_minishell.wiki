@@ -1,5 +1,4 @@
-# DEFINITIONS
-### TOKEN
+## TOKEN
 ```
 WORD
 	sequence of characters treated as a unit
@@ -7,21 +6,21 @@ WORD
 OPERATOR
 	unquoted metacharacter
 ```
-### METACHARACTERS
+## METACHARACTERS
 ```
 space, tab, newline
 | & ; ( ) < >
 ```
-### ESCAPE CHARACTER
+## ESCAPE CHARACTER
 ```
 non-quoted backslash \
 preserves literal value of next character that follows
 ```
-### BUILTIN
+## BUILTIN
 ```
 command implemented in shell
 ```
-### QUOTES
+## QUOTES
 ```
 SINGLE
 	preserves the literal value of each character within the quotes
