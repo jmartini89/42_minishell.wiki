@@ -64,8 +64,7 @@ last command executed, or zero if no commands are executed. If filename is
 not found, or cannot be read, the return status is non-zero. This builtin is
 equivalent to source.
 ## cd
-```
-	cd [-L|[-P [-e]] [-@] [directory]
+`cd [-L|[-P [-e]] [-@] [directory]`\
 Change the current working directory to directory. If directory is not supplied,
 the value of the HOME shell variable is used. Any additional arguments following
 directory are ignored. If the shell variable CDPATH exists, it is used as a search
@@ -91,17 +90,13 @@ ment, and the directory change is successful, the absolute pathname of the new
 working directory is written to the standard output.
 The return status is zero if the directory is successfully changed, non-zero oth-
 erwise.
-```
 ## exit
-```
-	exit [n]
+`exit [n]`\
 Exit the shell, returning a status of n to the shell’s parent. If n is omitted, the
 exit status is that of the last command executed. Any trap on EXIT is executed
 before the shell terminates.
-```
 ## export
-```
-	export [-fn] [-p] [name[=value]]
+`export [-fn] [-p] [name[=value]]`\
 Mark each name to be passed to child processes in the environment. If the
 -f option is supplied, the names refer to shell functions; otherwise the names
 refer to shell variables. The -n option means to no longer mark each name for
@@ -112,19 +107,15 @@ of the variable is set to value.
 The return status is zero unless an invalid option is supplied, one of the names
 is not a valid shell variable name, or -f is supplied with a name that is not a
 shell function.
-```
 ## pwd
-```
-	pwd [-LP]
+`pwd [-LP]`\
 Print the absolute pathname of the current working directory. If the -P option
 is supplied, the pathname printed will not contain symbolic links. If the -L
 option is supplied, the pathname printed may contain symbolic links. The
 return status is zero unless an error is encountered while determining the name
 of the current directory or an invalid option is supplied.
-```
 ## unset
-```
-	unset [-fnv] [name]
+`unset [-fnv] [name]`\
 Remove each variable or function name. If the -v option is given, each name
 refers to a shell variable and that variable is removed. If the -f option is given,
 the names refer to shell functions, and the function definition is removed. If
@@ -136,4 +127,3 @@ any, is unset. Readonly variables and functions may not be unset. Some shell
 variables lose their special behavior if they are unset; such behavior is noted in
 the description of the individual variables. The return status is zero unless a
 name is readonly.
-```
