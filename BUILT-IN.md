@@ -1,53 +1,3 @@
-# DEFINITIONS
-### TOKEN
-```
-WORD
-	sequence of characters treated as a unit
-	may not include unquoted metacharacters
-OPERATOR
-	unquoted metacharacter
-```
-### METACHARACTERS
-```
-space, tab, newline
-| & ; ( ) < >
-```
-### ESCAPE CHARACTER
-```
-non-quoted backslash \
-preserves literal value of next character that follows
-```
-### BUILTIN
-```
-command implemented in shell
-```
-### QUOTES
-```
-SINGLE
-	preserves the literal value of each character within the quotes
-DOUBLE
-	preserves the literal value of all characters within the quotes
-	exception: $ ‘ \ !
-```
-# OPERATIONS
-1. Reads input.
-
-2. Breaks the input into words and operators, obeying the quoting rules.
-These tokens are separated by metacharacters.
-Alias expansion is performed by this step.
-
-3. Parses the tokens into simple and compound commands.
-
-4. Performs the various shell expansions,
-breaking the expanded tokens into lists of filenames and commands and arguments.
-
-5. Performs any necessary redirections
-and removes the redirection operators and their operands from the argument list.
-
-6. Executes the command.
-
-7. Optionally waits for the command to complete and collects its exit status.
-#	BUILTIN
 ## . (a period)
 `. filename [arguments]`
 * Read and execute commands from the filename argument in the current shell context.
@@ -72,6 +22,36 @@ and removes the redirection operators and their operands from the argument list.
 * If directory is ‘-’, it is converted to $OLDPWD before the directory change is attempted.
 * If a non-empty directory name from CDPATH is used, or if ‘-’ is the first argument, and the directory change is successful, the absolute pathname of the new working directory is written to the standard output.
 * The return status is zero if the directory is successfully changed, non-zero otherwise.
+## echo
+`echo [-neE] [arg ...]`
+* Output the args, separated by spaces, terminated with a newline.
+* The return status is 0 unless a write error occurs. 
+* If -n is specified, the trailing newline is suppressed.
+* If the -e option is given, interpretation of the following backslash-escaped characters is enabled.
+* The -E option disables the interpretation of these escape characters, even on systems where they are interpreted by default.
+* The xpg_echo shell option may be used to dynamically determine whether or not echo expands these escape characters by default.
+* echo does not interpret -- to mean the end of options.
+* echo interprets the following escape sequences:
+```
+\a alert (bell)
+\b backspace
+\c suppress further output
+\e
+\E escape
+\f form feed
+\n new line
+\r carriage return
+\t horizontal tab
+\v vertical tab
+\\ backslash
+\0nnn the eight-bit character whose value is the octal value nnn (zero to three octal digits)
+\xHH the eight-bit character whose value is the hexadecimal value HH (one or two hex digits)
+\uHHHH the Unicode (ISO/IEC 10646) character whose value is the hexadecimal value HHHH (one to four hex digits)
+\UHHHHHHHH
+the Unicode (ISO/IEC 10646) character whose value is the hexadecimal value HHHHHHHH (one to eight hex digits)
+```
+## env
+### TODO : not a BASH builtin
 ## exit
 `exit [n]`
 * Exit the shell, returning a status of n to the shell’s parent.
@@ -91,6 +71,9 @@ and removes the redirection operators and their operands from the argument list.
 * If the -P option is supplied, the pathname printed will not contain symbolic links.
 * If the -L option is supplied, the pathname printed may contain symbolic links.
 * The return status is zero unless an error is encountered while determining the name of the current directory or an invalid option is supplied.
+## source
+`source filename`
+* A synonym for .
 ## unset
 `unset [-fnv] [name]`
 * Remove each variable or function name.
