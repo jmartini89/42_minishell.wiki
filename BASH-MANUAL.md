@@ -49,8 +49,7 @@ and removes the redirection operators and their operands from the argument list.
 7. Optionally waits for the command to complete and collects its exit status.
 #	BUILTIN
 ## . (a period)
-```
-	. filename [arguments]
+`. filename [arguments]`\
 Read and execute commands from the filename argument in the current shell
 context. If filename does not contain a slash, the PATH variable is used to find
 filename. When Bash is not in posix mode, the current directory is searched
@@ -64,7 +63,6 @@ retained when source completes. The return status is the exit status of the
 last command executed, or zero if no commands are executed. If filename is
 not found, or cannot be read, the return status is non-zero. This builtin is
 equivalent to source.
-```
 ## cd
 ```
 	cd [-L|[-P [-e]] [-@] [directory]
