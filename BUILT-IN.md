@@ -24,7 +24,8 @@
 * If -n is specified, the trailing newline is suppressed.
 * echo does not interpret -- to mean the end of options.
 ## env
-**TODO : not a BASH builtin**
+`env`
+* Same as export with no name supplied: dislay a list of names of all exported variables.
 ## exit
 `exit [n]`
 * Exit the shell, returning a status of n to the shell’s parent.
