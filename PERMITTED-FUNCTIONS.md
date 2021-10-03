@@ -42,12 +42,18 @@ unlink
 ### execution
 ```
 execve
-dup
-dup2
-pipe
 opendir
 readdir
 closedir
+```
+### pipe
+```
+dup
+dup2
+pipe
+```
+### error
+```
 strerror
 errno
 ```
