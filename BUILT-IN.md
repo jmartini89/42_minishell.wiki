@@ -11,11 +11,9 @@
 `cd [directory]`
 * Change the current working directory to directory. If directory is not supplied, the value of the HOME shell variable is used.
 * Any additional arguments following directory are ignored.
-* If the shell variable CDPATH exists, it is used as a search path: each directory name in CDPATH is searched for directory, with alternative directory names in CDPATH separated by a colon (‘:’). If directory begins with a slash, CDPATH is not used.
 * By default symbolic links in directory are resolved after cd processes an instance of ‘..’ in directory.
 * If ‘..’ appears in directory, it is processed by removing the immediately preceding pathname component, back to a slash or the beginning of directory.
-* If directory is ‘-’, it is converted to $OLDPWD before the directory change is attempted.
-* If a non-empty directory name from CDPATH is used, or if ‘-’ is the first argument, and the directory change is successful, the absolute pathname of the new working directory is written to the standard output.
+* If directory is ‘-’, it is converted to $OLDPWD before the directory change is attempted. If the directory change is successful, the absolute pathname of the new working directory is written to the standard output.
 * The return status is zero if the directory is successfully changed, non-zero otherwise.
 ## echo
 `echo [-n] [arg ...]`
@@ -28,7 +26,7 @@
 * Same as export with no name supplied: dislay a list of names of all exported variables.
 ## exit
 `exit [n]`
-* Exit the shell, returning a status of n to the shell’s parent.
+* Exit the shell, returning a status of n to the shell’s parent. (NOT IMPLEMENTED)
 * If n is omitted, the exit status is that of the last command executed.
 * Any trap on EXIT is executed before the shell terminates.
 ## export
