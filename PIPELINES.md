@@ -1,4 +1,3 @@
-### PIPELINES
 * A pipeline is a sequence of one or more commands separated by the control operator `|`.
 * The format for a pipeline is `command1 [ | command2 ] ...`
 * The output of each command in the pipeline is connected via a pipe to the input of the next command. That is, each command reads the previous command’s output. This connection is performed before any redirections specified by the command.
