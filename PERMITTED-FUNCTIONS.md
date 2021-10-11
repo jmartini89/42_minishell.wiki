@@ -14,11 +14,14 @@ malloc
 free
 write
 ```
-### file descriptor
+### fd / pipe
 ```
 open
 read
 close
+dup
+dup2
+pipe
 ```
 ### process
 ```
@@ -46,12 +49,6 @@ execve
 opendir
 readdir
 closedir
-```
-### pipe
-```
-dup
-dup2
-pipe
 ```
 ### error
 ```
