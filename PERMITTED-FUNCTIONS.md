@@ -19,6 +19,7 @@ write
 open
 read
 close
+unlink
 dup
 dup2
 pipe
@@ -41,7 +42,6 @@ chdir
 stat
 lstat
 fstat
-unlink
 ```
 ### execution
 ```
