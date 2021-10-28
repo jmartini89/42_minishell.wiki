@@ -33,7 +33,6 @@ The general format for redirecting output is:<br />
 ```
 [n]>[|]word
 ```
-If the redirection operator is `>`, and the noclobber option to the set builtin has been enabled, the redirection will fail if the file whose name results from the expansion of `word` exists and is a regular file. If the redirection operator is `>|`, or the redirection operator is `>` and the noclobber option is not enabled, the redirection is attempted even if the file named by `word` exists.
 ## Appending Redirected Output
 Redirection of output in this fashion causes the file whose name results from the expansion of `word` to be opened for appending on file descriptor `n`, or the standard output (file descriptor 1) if `n` is not specified. If the file does not exist it is created.<br />
 The general format for appending output is:<br />
