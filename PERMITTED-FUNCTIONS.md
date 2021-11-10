@@ -16,6 +16,7 @@ write
 ```
 ### fd / pipe
 ```
+access
 open
 read
 close
@@ -32,6 +33,7 @@ waitpid
 wait3
 wait4
 signal
+sigaction
 kill
 exit
 ```
