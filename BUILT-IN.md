@@ -26,7 +26,7 @@
 * Same as export with no name supplied: dislay a list of names of all exported variables.
 ## exit
 `exit [n]`
-* Exit the shell, returning a status of n to the shell’s parent. (NOT IMPLEMENTED)
+* Exit the shell, returning a status of n to the shell’s parent.
 * If n is omitted, the exit status is that of the last command executed.
 * Any trap on EXIT is executed before the shell terminates.
 ## export
